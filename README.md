@@ -1,16 +1,59 @@
-## Hi there 👋
+# Hi 👋, I'm Sanjay Kumawat
 
-<!--
-**sanjayk6367/sanjayk6367** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### B.Tech AI & Data Science Student | Full Stack Developer | Data Science & ML Enthusiast
 
-Here are some ideas to get you started:
+I'm a B.Tech student specializing in Artificial Intelligence & Data Science, interested in building practical software solutions and exploring Data Science and Machine Learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 B.Tech in Artificial Intelligence & Data Science
+- 💻 Interested in Full Stack Development
+- 📊 Exploring Data Science & Machine Learning
+- 🐍 Currently improving my Python skills
+- 🌱 Currently learning JavaScript, React.js and Data Science
+- 🚀 Building projects to strengthen my development and problem-solving skills
+
+## 🛠️ Tech Stack
+
+### Programming & Development
+- Python
+- JavaScript
+- HTML
+- CSS
+- MySQL
+- Git & GitHub
+
+### Data Science & AI
+- Python for Data Science
+- NumPy
+- Pandas
+- Machine Learning
+
+## 🚀 Featured Projects
+
+### 📊 Sales Analytics Dashboard
+A data analytics project focused on exploring and visualizing sales data.
+
+### 💻 Hackathon Project
+A JavaScript-based project developed as part of a hackathon.
+
+### 🗄️ Student Database System
+A database project implementing CRUD operations using MySQL.
+
+## 📚 Currently Learning
+
+- Advanced Python
+- JavaScript
+- React.js
+- Data Structures & Algorithms
+- Data Science & Machine Learning
+
+## 🎯 Career Goal
+
+To become a skilled Full Stack Developer with strong knowledge of Data Science and Machine Learning, while building real-world projects and continuously improving my technical skills.
+
+## 🤝 Connect With Me
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/sanjay-kumawat-a8728a330)
+
+---
+
+⭐ Thanks for visiting my profile!
